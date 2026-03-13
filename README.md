@@ -392,3 +392,8 @@ tbody.innerHTML+=row;
 </body>
 
 </html>
+<br><br>
+
+<button onclick="printReport()" style="padding:10px 20px; font-size:16px;">
+🖨 Print Engine Health Report
+</button>
