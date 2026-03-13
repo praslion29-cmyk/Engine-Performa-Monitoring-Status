@@ -397,3 +397,14 @@ tbody.innerHTML+=row;
 <button onclick="printReport()" style="padding:10px 20px; font-size:16px;">
 🖨 Print Engine Health Report
 </button>
+
+<script>
+
+function printReport() {
+    window.print();
+}
+
+</script>
+
+</body>
+</html>
